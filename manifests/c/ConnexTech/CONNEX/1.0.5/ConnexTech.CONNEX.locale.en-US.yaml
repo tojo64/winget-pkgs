@@ -1,0 +1,31 @@
+# Created for CONNEX official WinGet submission
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+
+PackageIdentifier: ConnexTech.CONNEX
+PackageVersion: 1.0.5
+PackageLocale: en-US
+Publisher: CONNEX
+PublisherUrl: https://connexapp.info
+PublisherSupportUrl: https://github.com/tojo64/CONNEX-Downloads/issues
+Author: Bhaswar Acharya
+PackageName: CONNEX Desktop
+PackageUrl: https://connexapp.info
+License: Proprietary
+LicenseUrl: https://connexapp.info
+Copyright: Copyright (c) 2025-2026 Bhaswar Acharya & Soumyajit Dey (CONNEX)
+ShortDescription: Local-first cross-platform device ecosystem uniting Windows, Linux, and Android.
+Description: |-
+  CONNEX connects your Windows PC, Linux workstation, and Android phone in a private, local-first workspace.
+  Transfer files directly over encrypted peer-to-peer links, browse phone storage, view PDFs and office documents, play local media, and manage files with zero mandatory cloud lock-in.
+Moniker: connex
+Tags:
+- file-transfer
+- device-bridge
+- pdf-viewer
+- file-manager
+- cross-platform
+- media-player
+- productivity
+ReleaseNotesUrl: https://github.com/tojo64/CONNEX-Downloads/releases/tag/v1.0.5
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
